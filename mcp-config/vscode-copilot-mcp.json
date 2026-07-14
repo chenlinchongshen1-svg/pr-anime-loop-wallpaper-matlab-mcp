@@ -1,0 +1,20 @@
+{
+    "servers": {
+        "matlab": {
+            "type": "stdio",
+            "command": "<替换为 matlab-mcp-server-windows-x64.exe 完整路径>",
+            "args": [
+                "--matlab-root=<替换为 MATLAB 根目录，不含 /bin>",
+                "--matlab-display-mode=nodesktop",
+                "--initialize-matlab-on-startup=true"
+            ]
+        },
+        "matlab-custom": {
+            "type": "stdio",
+            "command": "<替换为 conda 环境 python.exe 完整路径>",
+            "args": [
+                "<替换为 matlab_custom_mcp.py 完整路径>"
+            ]
+        }
+    }
+}
